@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Model files and weights (large files - excluded from git)
+*.h5
+*.ckpt
+*.pth
+*.pt
+models/*.pkl
+*.npy
+
+# Data files (keep structure, ignore large data)
+data/*.pkl
+data/*.zip
+data/*.tar.gz
+data/fra.txt
+
+# Generated outputs (exclude by default, but keep assessment plots)
+plots/*.png
+plots/*.jpg
+plots/*.pdf
+!plots/problem1_training_history.png
+!plots/problem2_*_caption.png
+!plots/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

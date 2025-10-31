@@ -1,0 +1,10 @@
+# Assignment compatible versions - using closest available
+Keras==2.4.3
+tensorflow==2.4.1
+torch==1.9.0
+torchvision==0.10.0
+numpy==1.19.5
+scikit-learn==0.24.2
+Pillow==8.2.0
+matplotlib==3.4.3
+jupyter==1.0.0
